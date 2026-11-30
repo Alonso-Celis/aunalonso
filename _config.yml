@@ -1,0 +1,4 @@
+# Only index.html is published. Folders starting with "_" (like _archivo/) are never published.
+exclude:
+  - README.md
+  - .gitignore
